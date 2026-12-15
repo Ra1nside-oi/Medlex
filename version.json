@@ -1,0 +1,6 @@
+{
+  "build": 4,
+  "version": "v4",
+  "entry": "index.html",
+  "notes": "自动检查更新、安全缓存替换、独立修复入口"
+}
