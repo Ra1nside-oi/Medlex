@@ -1,6 +1,6 @@
 {
-  "build": 6,
-  "version": "v6",
+  "build": 7,
+  "version": "v7",
   "entry": "index.html",
-  "notes": "移除在线翻译；核心词汇及搭配句型均有本地例句译文"
+  "notes": "新增收藏、收藏词库及专属背诵；保留原有词库和数据"
 }
