@@ -1,6 +1,6 @@
 {
-  "build": 5,
-  "version": "v5",
+  "build": 6,
+  "version": "v6",
   "entry": "index.html",
-  "notes": "文献例句中文译文（首批150条）及单句在线翻译入口"
+  "notes": "移除在线翻译；核心词汇及搭配句型均有本地例句译文"
 }
