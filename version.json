@@ -1,6 +1,6 @@
 {
-  "build": 7,
-  "version": "v7",
+  "build": 8,
+  "version": "v8",
   "entry": "index.html",
-  "notes": "新增收藏、收藏词库及专属背诵；保留原有词库和数据"
+  "notes": "双向翻卡、本组预览、底部导航固定、本地优先启动；仅保留 Samantha 和 Karen，移除内置 MP3。"
 }
