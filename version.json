@@ -1,6 +1,6 @@
 {
-  "build": 8,
-  "version": "v8",
+  "build": 9,
+  "version": "v9",
   "entry": "index.html",
-  "notes": "双向翻卡、本组预览、底部导航固定、本地优先启动；仅保留 Samantha 和 Karen，移除内置 MP3。"
+  "notes": "背诵底部操作栏固定、收藏星标移至卡片顶部；保留双向翻卡、离线优先和学习记录。"
 }

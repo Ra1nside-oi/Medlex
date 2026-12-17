@@ -1,6 +1,6 @@
-const BUILD=8;
+const BUILD=9;
 const PREFIX='medlex-35-';
-const CACHE=PREFIX+'v8-local-first';
+const CACHE=PREFIX+'v9-local-first';
 const base=new URL(self.registration.scope);
 const url=f=>new URL(f,base).href;
 const fresh=f=>{const u=new URL(f,base);u.searchParams.set('_medlex',Date.now());return u.href};
